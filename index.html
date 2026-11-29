@@ -1,1 +1,28 @@
-Hello, this is the 2nd page of the project
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>L'univers de Dofus, le fan site</title>
+</head>
+<body>
+  <!-- Conteneur vide que JavaScript va remplir -->
+  <div id="contenu"></div>
+
+  <script>
+    const zone = document.getElementById("contenu");
+
+    // Création du titre
+    const titre = document.createElement("h1");
+    titre.textContent = "Bienvenue sur mon site généré en JS !";
+
+    // Création du lien (indispensable pour Google)
+    const lien = document.createElement("a");
+    lien.href = "https://github.io";
+    lien.textContent = "Voir mon projet serveurs";
+
+    // Ajout dans la page
+    zone.appendChild(titre);
+    zone.appendChild(lien);
+  </script>
+</body>
+</html>
